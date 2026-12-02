@@ -20,6 +20,8 @@ from app.services.contract_ship import ContractShipService
 from app.services.return_goods import ReturnGoodsService
 from app.services.performance import PerformanceService
 from app.services.urge import UrgeService
+from app.services.merge import MergeReceiptService
+from app.services.adjustment import ScoreAdjustmentService
 
 SERVICES: dict[str, BaseModuleService] = {
     "shipment": ShipmentService(),
@@ -40,6 +42,11 @@ SERVICES: dict[str, BaseModuleService] = {
     "return_goods": ReturnGoodsService(),
     "performance": PerformanceService(),
     "urge": UrgeService(),
+    "merge_receipt": MergeReceiptService(),
+    "score_adjustment": ScoreAdjustmentService(),
+    # 业务别名：通用资源路由按这些 key 也能分派到核并回执服务。
+    "exception_merge": MergeReceiptService(),
+    "merge": MergeReceiptService(),
 }
 
 

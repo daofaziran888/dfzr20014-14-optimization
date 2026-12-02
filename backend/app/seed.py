@@ -376,4 +376,8 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
             "负责人": "张明", "生效版本": "v1", "备注说明": "钢材板已到达但尚未签收"
         },
     ],
+    # 异常批量核并回执：由 POST /api/exception-merges 批量核并生成。
+    "merge_receipt": [],
+    # 已审定考核周期因核并修正产生的差额待办（改分事项），留待复核。
+    "score_adjustment": [],
 }
